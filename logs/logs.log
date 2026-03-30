@@ -1,0 +1,55 @@
+2026-03-18 02:35:22,542 - SRMC_OCR_Bot.main - INFO - wait_for_internet:49 - Internet connection is active. Resuming execution.
+2026-03-18 02:35:24,874 - SRMC_OCR_Bot.main - INFO - __init__:96 - Using active completed list: 35c74833-429f-4205-a860-6ac472ffbf27
+2026-03-18 02:35:25,635 - SRMC_OCR_Bot.main - INFO - _validate_configs:118 - Starting startup validation...
+2026-03-18 02:35:25,635 - SRMC_OCR_Bot.main - INFO - _validate_configs:123 - Validating SharePoint configuration...
+2026-03-18 02:35:25,636 - SRMC_OCR_Bot.main - INFO - _validate_configs:140 - Validating mailer configuration...
+2026-03-18 02:35:26,002 - SRMC_OCR_Bot.main - INFO - _validate_configs:170 - Validating SharePoint connection and list...
+2026-03-18 02:35:26,771 - SRMC_OCR_Bot.main - INFO - _validate_configs:174 - SharePoint connection successful
+2026-03-18 02:35:27,405 - SRMC_OCR_Bot.main - INFO - _validate_configs:181 - SharePoint list exists: 898b5ff7-23aa-4be1-83bc-fb92496fdcc5
+2026-03-18 02:35:27,406 - SRMC_OCR_Bot.main - INFO - _validate_configs:186 - Ensuring required SharePoint folders exist...
+2026-03-18 02:35:28,023 - SRMC_OCR_Bot.main - INFO - _validate_configs:190 - Input folder ensured: test
+2026-03-18 02:35:28,670 - SRMC_OCR_Bot.main - INFO - _validate_configs:194 - Output folder ensured: output
+2026-03-18 02:35:29,318 - SRMC_OCR_Bot.main - INFO - _validate_configs:198 - Invalid folder ensured: invalid
+2026-03-18 02:35:29,840 - SRMC_OCR_Bot.main - INFO - _validate_configs:204 - Exception folder ensured: exceptions
+2026-03-18 02:35:29,841 - SRMC_OCR_Bot.main - INFO - _validate_configs:221 - Startup validation completed successfully - all configurations validated
+2026-03-18 02:35:29,871 - SRMC_OCR_Bot.main - INFO - wait_for_internet:49 - Internet connection is active. Resuming execution.
+2026-03-18 02:35:29,873 - SRMC_OCR_Bot.main - INFO - run:612 - Checking for approved documents to post-process...
+2026-03-18 02:35:30,482 - SRMC_OCR_Bot.postprocess - INFO - process_approved_documents:513 - Date changed, ensuring date-based folder exists: output/2026-03-18
+2026-03-18 02:35:32,191 - SRMC_OCR_Bot.postprocess - INFO - process_approved_documents:518 - Using date-based folder: output/2026-03-18
+2026-03-18 02:35:32,193 - SRMC_OCR_Bot.postprocess - INFO - process_approved_documents:537 - Date changed, ensuring date-based invalid folder exists: invalid/2026-03-18
+2026-03-18 02:35:33,843 - SRMC_OCR_Bot.postprocess - INFO - process_approved_documents:544 - Using date-based invalid folder: invalid/2026-03-18
+2026-03-18 02:35:34,956 - SRMC_OCR_Bot.postprocess - INFO - process_approved_documents:565 - Populated existing_files with 2 base filename patterns from date folder and invalid folder
+2026-03-18 02:35:35,468 - SRMC_OCR_Bot.postprocess - INFO - process_approved_documents:585 - Found 2 documents in Processing status to check for Base64.ai approval
+2026-03-18 02:35:35,469 - SRMC_OCR_Bot.postprocess - INFO - _process_document:140 - Processing document: test1.pdf (ID: 014IK34L6R6IBXSMK6MVF2YJ7LVMIV4ZO2)
+2026-03-18 02:35:37,843 - SRMC_OCR_Bot.postprocess - INFO - _process_document:221 - Document test1.pdf status is 'needsReview', not 'Approved'. Skipping.
+2026-03-18 02:35:37,843 - SRMC_OCR_Bot.postprocess - INFO - _process_document:140 - Processing document: 1st doc_facesheet_p2-8-20-25_conf90.pdf (ID: 014IK34L5IGDBECTZRJFGZKJ4BWEJ6NOXW)
+2026-03-18 02:35:40,267 - SRMC_OCR_Bot.postprocess - INFO - _process_document:221 - Document 1st doc_facesheet_p2-8-20-25_conf90.pdf status is 'needsReview', not 'Approved'. Skipping.
+2026-03-18 02:35:40,268 - SRMC_OCR_Bot.main - INFO - run:620 - Watching SharePoint folder: test...
+2026-03-18 15:01:35,241 - SRMC_OCR_Bot.main - INFO - wait_for_internet:50 - Internet connection is active. Resuming execution.
+2026-03-18 15:01:37,480 - SRMC_OCR_Bot.main - INFO - __init__:97 - Using active completed list: 35c74833-429f-4205-a860-6ac472ffbf27
+2026-03-18 15:01:37,947 - SRMC_OCR_Bot.main - INFO - _validate_configs:119 - Starting startup validation...
+2026-03-18 15:01:37,947 - SRMC_OCR_Bot.main - INFO - _validate_configs:124 - Validating SharePoint configuration...
+2026-03-18 15:01:37,948 - SRMC_OCR_Bot.main - INFO - _validate_configs:141 - Validating mailer configuration...
+2026-03-18 15:01:38,356 - SRMC_OCR_Bot.main - INFO - _validate_configs:171 - Validating SharePoint connection and list...
+2026-03-18 15:01:38,984 - SRMC_OCR_Bot.main - INFO - _validate_configs:175 - SharePoint connection successful
+2026-03-18 15:01:39,444 - SRMC_OCR_Bot.main - INFO - _validate_configs:182 - SharePoint list exists: 898b5ff7-23aa-4be1-83bc-fb92496fdcc5
+2026-03-18 15:01:39,444 - SRMC_OCR_Bot.main - INFO - _validate_configs:187 - Ensuring required SharePoint folders exist...
+2026-03-18 15:01:39,987 - SRMC_OCR_Bot.main - INFO - _validate_configs:191 - Input folder ensured: test
+2026-03-18 15:01:40,487 - SRMC_OCR_Bot.main - INFO - _validate_configs:195 - Output folder ensured: output
+2026-03-18 15:01:40,999 - SRMC_OCR_Bot.main - INFO - _validate_configs:199 - Invalid folder ensured: invalid
+2026-03-18 15:01:41,521 - SRMC_OCR_Bot.main - INFO - _validate_configs:205 - Exception folder ensured: exceptions
+2026-03-18 15:01:41,522 - SRMC_OCR_Bot.main - INFO - _validate_configs:222 - Startup validation completed successfully - all configurations validated
+2026-03-18 15:01:41,532 - SRMC_OCR_Bot.main - INFO - wait_for_internet:50 - Internet connection is active. Resuming execution.
+2026-03-18 15:01:41,533 - SRMC_OCR_Bot.main - INFO - run:613 - Checking for approved documents to post-process...
+2026-03-18 15:01:42,045 - SRMC_OCR_Bot.postprocess - INFO - process_approved_documents:513 - Date changed, ensuring date-based folder exists: output/2026-03-18
+2026-03-18 15:01:43,650 - SRMC_OCR_Bot.postprocess - INFO - process_approved_documents:518 - Using date-based folder: output/2026-03-18
+2026-03-18 15:01:43,651 - SRMC_OCR_Bot.postprocess - INFO - process_approved_documents:537 - Date changed, ensuring date-based invalid folder exists: invalid/2026-03-18
+2026-03-18 15:01:45,363 - SRMC_OCR_Bot.postprocess - INFO - process_approved_documents:544 - Using date-based invalid folder: invalid/2026-03-18
+2026-03-18 15:01:46,386 - SRMC_OCR_Bot.postprocess - INFO - process_approved_documents:565 - Populated existing_files with 2 base filename patterns from date folder and invalid folder
+2026-03-18 15:01:46,934 - SRMC_OCR_Bot.postprocess - INFO - process_approved_documents:585 - Found 2 documents in Processing status to check for Base64.ai approval
+2026-03-18 15:01:46,934 - SRMC_OCR_Bot.postprocess - INFO - _process_document:140 - Processing document: 1st doc_facesheet_p2-8-20-25_conf90.pdf (ID: 014IK34L5IGDBECTZRJFGZKJ4BWEJ6NOXW)
+2026-03-18 15:01:49,357 - SRMC_OCR_Bot.postprocess - INFO - _process_document:221 - Document 1st doc_facesheet_p2-8-20-25_conf90.pdf status is 'needsReview', not 'Approved'. Skipping.
+2026-03-18 15:01:49,358 - SRMC_OCR_Bot.postprocess - INFO - _process_document:140 - Processing document: test1.pdf (ID: 014IK34L6R6IBXSMK6MVF2YJ7LVMIV4ZO2)
+2026-03-18 15:01:51,495 - SRMC_OCR_Bot.postprocess - INFO - _process_document:221 - Document test1.pdf status is 'needsReview', not 'Approved'. Skipping.
+2026-03-18 15:01:51,496 - SRMC_OCR_Bot.main - INFO - run:621 - Watching SharePoint folder: test...
+2026-03-18 15:01:54,133 - SRMC_OCR_Bot.main - INFO - run:750 - --once flag detected: exiting after single run

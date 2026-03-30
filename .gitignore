@@ -1,0 +1,52 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+config/.env
+config/.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+coverage.xml
+*.cover
+
+# Virtual environments
+myenv/
+.venv/
+venv/
+env/
+
+# Logs and local runtime
+logs/
+*.log
+delta_state.json
+
+# Jupyter (exclude notebooks that may contain credentials)
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+db.ipynb
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local data (uncomment if these should stay machine-only)
+# email_recipients.xlsx
